@@ -4,9 +4,8 @@
   "description": "descript module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc",
-    "test": "mocha --reporter spec"
+    "test": "mocha --reporter spec",
+    "build": "node init && tsc"
   },
   "repository": {
     "type": "git",
@@ -25,6 +24,7 @@
     "typescript": "^3.7.5"
   },
   "dependencies": {
+    "node-fetch": "^3.3.2",
     "pluralize": "^8.0.0"
   }
 }
